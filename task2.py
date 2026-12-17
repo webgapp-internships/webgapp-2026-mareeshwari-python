@@ -1,17 +1,21 @@
 total = 15
-num = -1
-while num <= total:
- num = int(input("enter a number:"))
- if num == 0:
-    print("exited")
-    break
- elif num < 0:
+i = 1
+found = False
+num = int(input("enter a number:"))
+while  num >= 1 and num <= total:
+    if num == i:
+        print("number is found")
+        found = True
+        break
+    i += 1
+if num == 0:
+    print("condition is stopped")
+elif num < 0:
     print("negative number")
- elif num <= total:
-        for i in range(1, num+1):
-           print(num)
-        print("it is satisfied")
- else:
+elif num > total:
+           print("num is  greater then total")
+           print("exited")
+else:
     print("END")
 
 
